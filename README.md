@@ -8,8 +8,6 @@ Native Android TV, phone and tablet edition of [ZeltaTV](https://github.com/zelt
 with Kotlin, Jetpack Compose and Media3/ExoPlayer. Same shell as the desktop app, designed for a
 remote and for touch.
 
-**Also available for [PC](https://github.com/zeltatv/zeltatv).**
-
 ## Download
 
 [**Download ZeltaTV APK**](https://github.com/zeltatv/android/releases/latest) - the APK is
