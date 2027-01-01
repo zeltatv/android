@@ -143,6 +143,11 @@ class PlayerViewModel(application: Application) : AndroidViewModel(application) 
     private var loadJob: Job? = null
 
     init {
+        // Subtitles are always off: ignore every text track the stream exposes.
+        player.trackSelectionParameters = player.trackSelectionParameters.buildUpon()
+            .setTrackTypeDisabled(C.TRACK_TYPE_TEXT, true)
+            .build()
+
         player.addListener(object : Player.Listener {
             override fun onPlayerError(error: PlaybackException) {
                 isBuffering = false
